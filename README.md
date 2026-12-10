@@ -25,28 +25,33 @@ A full-stack freelance project, client, task, deliverable, and payment managemen
 
 ```text
 FreelanceHub/
-├── app/                     # Next.js App Router pages & API route handlers
-│   ├── api/                 # Backend REST route handlers (auth, clients, projects, tasks, deliverables, payments, dashboard, settings)
-│   ├── clients/             # Clients list & client details pages
-│   ├── deliverables/        # Deliverables management page
-│   ├── login/               # Sign in page
-│   ├── payments/            # Financial tracking & payment history page
-│   ├── projects/            # Projects list & project details pages
-│   ├── reports/             # Business reports & analytics page
-│   ├── settings/            # Account, preferences, security & DB diagnostics page
-│   ├── signup/              # Account registration page
-│   ├── tasks/               # Tasks & milestones page
-│   ├── globals.css
-│   ├── layout.tsx
-│   ├── not-found.tsx
-│   └── page.tsx             # Dashboard
-├── backend/                 # Server-side database, models & auth/session utilities
-│   ├── config/              # MongoDB connection helper
-│   ├── lib/                 # Password hashing, session tokens, cookies, API error handler
-│   └── models/              # Mongoose schemas (User, Settings, Client, Project, Task, Deliverable, Payment)
-├── frontend/                # Reusable client UI components
-│   └── components/          # AppShell, Sidebar, Header, BackButton, StatCard, tables & widgets
-├── proxy.ts                 # Next.js 16 request proxy for route & API authentication
+├── public/                  # Static public assets
+├── src/
+│   ├── app/                 # Next.js App Router pages & API route handlers
+│   │   ├── api/             # Backend REST route handlers (auth, clients, projects, tasks, deliverables, payments, dashboard, settings)
+│   │   ├── clients/         # Clients list & client details pages
+│   │   ├── deliverables/    # Deliverables management page
+│   │   ├── login/           # Sign in page
+│   │   ├── payments/        # Financial tracking & payment history page
+│   │   ├── projects/        # Projects list & project details pages
+│   │   ├── reports/         # Business reports & analytics page
+│   │   ├── settings/        # Account, preferences, security & DB diagnostics page
+│   │   ├── signup/          # Account registration page
+│   │   ├── tasks/           # Tasks & milestones page
+│   │   ├── globals.css
+│   │   ├── layout.tsx
+│   │   ├── not-found.tsx
+│   │   └── page.tsx         # Dashboard
+│   ├── components/          # Reusable UI components
+│   │   ├── common/          # AppShell, Sidebar, Header, BackButton, StatCard
+│   │   ├── ProjectStatus.tsx
+│   │   ├── ProjectTable.tsx
+│   │   ├── RecentActivity.tsx
+│   │   └── UpcomingDeadlines.tsx
+│   ├── lib/                 # MongoDB connection, password hashing, session tokens, cookies, API error handler
+│   ├── models/              # Mongoose schemas (User, Settings, Client, Project, Task, Deliverable, Payment)
+│   ├── types/               # Shared TypeScript interfaces (auth, dashboard)
+│   └── proxy.ts             # Next.js 16 request proxy for route & API authentication
 ├── .env.example             # Environment variable template
 └── package.json
 ```
